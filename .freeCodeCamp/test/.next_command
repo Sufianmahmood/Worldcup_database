@@ -306,3 +306,9 @@ __vsc_original_prompt_command=${PROMPT_COMMAND:-}
 ./queres.sh test
 ./queriessh test
 ./queries.sh test
+git init
+git add.
+git.add
+git add .
+__vsc_prompt_cmd_original
+git add .
